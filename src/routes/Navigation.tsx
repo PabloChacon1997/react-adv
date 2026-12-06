@@ -1,5 +1,7 @@
 import { BrowserRouter as Router, Routes, Route, NavLink } from 'react-router-dom'
+
 import logo from '../logo.svg'
+import { ShoppingPages } from '../02-component-patterns/pages/ShoppingPages'
 
 export const Navigation = () => {
   return (
@@ -23,7 +25,7 @@ export const Navigation = () => {
         <Routes>
           <Route path="/about" element={<h1>About</h1>} />
           <Route path="/users" element={<h1>Users</h1>} />
-          <Route path="/" element={<h1>Home</h1>} />
+          <Route path="/" element={<ShoppingPages />} />
         </Routes>
       </div>
     </Router>
