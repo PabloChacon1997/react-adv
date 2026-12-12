@@ -1,4 +1,4 @@
-import { ProductCard } from "../components/ProductCard"
+import ProductCard, { ProductButtons,  ProductImage, ProductTitle } from "../components"
 
 
 const product = {
@@ -20,7 +20,18 @@ export const ShoppingPages = () => {
         }}>
         <ProductCard
           product={product}
-        />
+        >
+          <ProductImage />
+          <ProductTitle />
+          <ProductButtons />
+        </ProductCard>
+        <ProductCard
+          product={product}
+        >
+          <ProductCard.Image />
+          <ProductCard.Title title="Cafe" />
+          <ProductCard.Buttons />
+        </ProductCard>
         </div>
       </div>
     </>
