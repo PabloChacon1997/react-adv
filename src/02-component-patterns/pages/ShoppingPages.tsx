@@ -1,5 +1,6 @@
 import ProductCard, { ProductButtons,  ProductImage, ProductTitle } from "../components"
 
+import '../styles/custom-styles.css'
 
 const product = {
   id: '1',
@@ -10,7 +11,7 @@ const product = {
 export const ShoppingPages = () => {
   return (
     <>
-      <div>
+      <div className="bg-dark">
         <h1>Shopping Store</h1>
         <hr />
         <div style={{
@@ -20,16 +21,28 @@ export const ShoppingPages = () => {
         }}>
         <ProductCard
           product={product}
+          className="bg-dark"
         >
-          <ProductImage />
-          <ProductTitle />
-          <ProductButtons />
+          <ProductImage className="custom-image" />
+          <ProductTitle className="text-white" />
+          <ProductButtons className="custom-buttons"/>
         </ProductCard>
         <ProductCard
           product={product}
+          className="bg-dark"
+        >
+          <ProductCard.Image className="custom-image"/>
+          <ProductCard.Title title="Cafe" className="text-white"/>
+          <ProductCard.Buttons className="custom-buttons" />
+        </ProductCard>
+        <ProductCard
+          product={product}
+          style={{
+            backgroundColor: '#70d1f8'
+          }}
         >
           <ProductCard.Image />
-          <ProductCard.Title title="Cafe" />
+          <ProductCard.Title />
           <ProductCard.Buttons />
         </ProductCard>
         </div>
